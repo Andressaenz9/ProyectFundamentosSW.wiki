@@ -1,1 +1,1 @@
-Alejandro Urbina 23 años ingenieria en sistemas
+Urbinabina: Alejandro Urbina 23 años ingenieria en sistemas, urbinam.aignacio@javeriana.edu.co 
